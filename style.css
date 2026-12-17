@@ -1,0 +1,132 @@
+* {
+    margin: 0 10px;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #F7F1E8;
+    background-size: cover;
+    background-position: left center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+button {
+   
+    margin: 15px;
+    padding: 10px;
+    border: 2px solid #D5BDAF;
+    background-color: #F3E5D8;
+    color: #2C1A12;
+    font-weight: bolder;
+    
+    border-radius: 9999px;
+    cursor: pointer;     /*"cursor: pointer;" serve para fazer o cursor virar aquela mãozinha ao passar a ele pelo elemento*/
+    
+}
+
+button:hover {
+    background-color: #B0752B;
+    color: white; /*"hover" muda a cor quando passa com o cursor por cima"*/
+}
+
+button:active { /*"active" faz o botão afundar quando é pressionado pelo cursor */
+  border-style: groove;
+  transform: scale(0.97) 
+}
+
+.button button {
+    font-family: "Montserrat", sans-serif;
+    font-weight: 800;
+    padding: 13px;
+    margin-bottom: 30px;
+
+
+}
+
+.titulo {
+    margin-top: 20px;
+    text-align: center;
+    font-family: "Fraunces", sans-serif;
+    font-weight: bold;
+    font-size: 48px;
+    border-bottom: 3px solid #E2D5C5;
+    color:#2C1A12;
+
+}
+
+.contato {
+    font-family: "Fraunces", serif;
+    font-weight: 600;
+    font-size: 28px;
+    text-align: center;
+    margin: 20px;
+    border-bottom: 1px solid #E2D5C5;
+    padding-bottom: 12px;
+
+
+
+
+}
+
+.confira-1 {
+    text-align: center;
+}
+
+.tudo-centro {
+text-align: center;
+}
+
+h3 {
+    margin: 15px;
+    font-family: "Fraunces", sans-serif;
+    
+}
+
+h2 {
+    margin: 25px;
+    color: #2C1A12;
+    font-size: 28px;
+    font-family: "Fraunces", sans-serif;
+}
+
+p {
+    font-family: "Fraunces", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+
+}
+
+.lanches {
+    font-size: 28px;
+    color: #F7F1E8;
+    border: 1.9px black solid;
+    margin: 0;
+    border-radius: 12px;
+    background-color:#3E2215;
+    font-weight: 700;
+    text-align: center;
+    padding: 12px 40px;
+    border: none;
+    max-width: 750px;
+    margin: 24px auto;
+    width: fit-content;
+    
+    
+
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+h1 {
+    color: #2C1A12;
+   
+}
